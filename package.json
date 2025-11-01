@@ -107,7 +107,7 @@
     "globals": "^16.4.0",
     "i18next": "^25.6.0",
     "jest-axe": "^10.0.0",
-    "jsdom": "^27.0.0",
+    "jsdom": "^27.1.0",
     "postcss": "^8.4.38",
     "prettier": "^3.6.2",
     "react-i18next": "^16.2.3",
@@ -119,7 +119,7 @@
     "typescript-eslint": "^8.46.2",
     "vite": "^7.1.7",
     "vite-plugin-pwa": "^1.1.0",
-    "vitest": "^3.2.4",
+    "vitest": "^4.0.6",
     "vitest-dom": "^0.1.1"
   }
 }
